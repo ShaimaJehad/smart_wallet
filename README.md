@@ -75,7 +75,6 @@ test/          اختبارات وحدة لمنطق التحليل
 
 
 <img width="1080" height="2220" alt="Screenshot_1795866656" src="https://github.com/user-attachments/assets/1a223f75-be6d-44f1-a247-b4a663aa7aec" />
-<img width="1080" height="2220" alt="Screenshot_1795866656" src="https://github.com/user-attachments/assets/cb1b0ee7-2350-43fb-8c4e-8e5dfc2451f8" />
 
 
 
